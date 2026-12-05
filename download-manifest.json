@@ -1,10 +1,10 @@
 {
- "version": "0.12.21",
- "bytes": 30882816,
- "sha256": "8f6e41341f8441ae1e00e95c21aabd63fe0cf0ae22fa6a9aab7238f666cfc1cb",
- "filename": "GENTLE_MEDICAL_CHECK_Setup_v0.12.21.exe",
+ "version": "0.12.22",
+ "bytes": 30883840,
+ "sha256": "3e919c31b5f74d36575b4bf5c31e4e48e95283cfed79b9798479b144bae91fb0",
+ "filename": "GENTLE_MEDICAL_CHECK_Setup_v0.12.22.exe",
  "parts": [
-  "assets/update-0.12.21-1.bin",
-  "assets/update-0.12.21-2.bin"
+  "assets/update-0.12.22-1.bin",
+  "assets/update-0.12.22-2.bin"
  ]
 }
